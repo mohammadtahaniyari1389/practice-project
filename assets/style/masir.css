@@ -1,0 +1,77 @@
+.displays_m{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding-bottom: 20px;
+}
+.cart_m {
+    flex: 0 0 calc(32.5% - 20px);
+    max-width: calc(32.5% - 20px);
+    width: calc(32.5% - 20px);
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s, box-shadow 0.25s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+.cart_img_n{
+    width: 500px;
+    height: 220px;
+    background: #ddd;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.title_m {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.6;
+    height: 48px; 
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+.price_box_m {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+.a_color{
+    text-decoration: none;
+    margin-right: 10px;
+    margin-left: 19px;
+}
+.content_m {
+    padding: 15px 10px 0px;
+    flex-grow: 1; 
+}
+
+@media (max-width: 992px) {
+    .cart_m {
+        flex: 0 0 calc(50% - 14px);
+        max-width: calc(50% - 14px);
+        width: calc(50% - 14px);
+    }
+}
+
+/* Media Query برای سایز گوشی (کوچکتر از 768 پیکسل) */
+@media (max-width: 768px) {
+    .cart_m {
+        flex: 0 0 100%; /* عرض کامل */
+        max-width: 100%; /* حداکثر عرض کامل */
+        width: 100%; /* عرض فعلی کامل */
+        margin-bottom: 20px; /* اضافه کردن فاصله عمودی بین کارت‌ها */
+    }
+    .cart_m:last-child {
+        margin-bottom: 0; /* حذف فاصله برای آخرین کارت */
+    }
+    .displays {
+        gap: 0; /* در حالت تک ستونه، گپ بین کارت‌ها معمولا حذف می‌شود */
+        padding-bottom: 0;
+    }
+}
